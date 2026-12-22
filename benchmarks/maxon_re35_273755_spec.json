@@ -1,0 +1,70 @@
+{
+  "component_name": "maxon RE 35 [273755, 48 V]",
+  "manufacturer": "maxon",
+  "part_number": "273755",
+  "nominal_voltage": {
+    "value": 48.0,
+    "unit": "Volt",
+    "source_page": 1
+  },
+  "terminal_resistance": {
+    "value": 3.09,
+    "unit": "Ohm",
+    "source_page": 1
+  },
+  "terminal_inductance": {
+    "value": 0.87,
+    "unit": "mH",
+    "source_page": 1
+  },
+  "torque_constant": {
+    "value": 62.2,
+    "unit": "mNm/A",
+    "source_page": 1
+  },
+  "speed_constant": {
+    "value": 154.0,
+    "unit": "rpm/V",
+    "source_page": 1
+  },
+  "rotor_inertia": {
+    "value": 65.0,
+    "unit": "gcm2",
+    "source_page": 1
+  },
+  "no_load_speed": {
+    "value": 7270.0,
+    "unit": "rpm",
+    "source_page": 1
+  },
+  "no_load_current": {
+    "value": 77.0,
+    "unit": "mA",
+    "source_page": 1
+  },
+  "nominal_torque": {
+    "value": 111.0,
+    "unit": "mNm",
+    "source_page": 1
+  },
+  "nominal_current": {
+    "value": 1.78,
+    "unit": "A",
+    "source_page": 1
+  },
+  "stall_torque": {
+    "value": 966.0,
+    "unit": "mNm",
+    "source_page": 1
+  },
+  "stall_current": {
+    "value": 15.5,
+    "unit": "A",
+    "source_page": 1
+  },
+  "mechanical_time_constant": {
+    "value": 5.0,
+    "unit": "ms",
+    "source_page": 1
+  }
+}

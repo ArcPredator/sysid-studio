@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sysid-studio"
+version = "0.1.0"
+description = "Auditable automated System Identification (Measurement CSV -> Dynamic Model): nonlinear SciPy least-squares fitting, Jacobian 95% confidence intervals, AIC/BIC model selection, residual whiteness audits, Phase-1 datasheet drift detection, MATLAB export, and Typst engineering reports."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Oliver Schmitt" }]
+dependencies = [
+    "pydantic>=2.10",
+    "pint>=0.24",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "matplotlib>=3.9",
+    "typer>=0.15",
+    "rich>=13.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[project.scripts]
+sysid = "sysid_studio.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sysid_studio"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
